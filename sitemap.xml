@@ -2,55 +2,55 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    <url>
       <loc>https://aegisnova.vercel.app/</loc>
-      <lastmod>2026-09-24</lastmod>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>1.0</priority>
    </url>
    <url>
       <loc>https://aegisnova.vercel.app/about</loc>
-      <lastmod>2026-09-24</lastmod>
+      <lastmod>2026-12-07</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://aegisnova.vercel.app/services</loc>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://aegisnova.vercel.app/catalog</loc>
-      <lastmod>2026-09-24</lastmod>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://aegisnova.vercel.app/services/parfums</loc>
-      <lastmod>2026-09-24</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.8</priority>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/services/sourcing</loc>
-      <lastmod>2026-09-24</lastmod>
+      <loc>https://aegisnova.vercel.app/catalogs/parfums</loc>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://aegisnova.vercel.app/services/inspection</loc>
-      <lastmod>2026-09-24</lastmod>
+      <loc>https://aegisnova.vercel.app/catalogs/bijoux</loc>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://aegisnova.vercel.app/services/admission</loc>
-      <lastmod>2026-09-24</lastmod>
+      <loc>https://aegisnova.vercel.app/catalogs/sofas</loc>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://aegisnova.vercel.app/services/tourism</loc>
-      <lastmod>2026-09-24</lastmod>
+      <loc>https://aegisnova.vercel.app/catalogs/sacs</loc>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
-      <loc>https://aegisnova.vercel.app/services/travel</loc>
-      <lastmod>2026-09-24</lastmod>
+      <loc>https://aegisnova.vercel.app/catalogs/maquillage</loc>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>

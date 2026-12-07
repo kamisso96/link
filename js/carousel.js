@@ -11,7 +11,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
         let currentIndex = 0;
         let autoPlayInterval;
-        const DELAY = 2000; 
+        const DELAY = 2000;
+
+        // Détecte si le carrousel est placé dans un accordéon (.service-item)
+        const accordionItem = carousel.closest('.service-item');
+        const isInAccordion = !!accordionItem;
 
         function updateDots() {
             dots.forEach(function (dot, i) {
@@ -38,6 +42,10 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         function startAutoPlay() {
+            // Ne pas lancer l'autoplay si le panneau est fermé
+            if (isInAccordion && !accordionItem.classList.contains('open')) {
+                return;
+            }
             stopAutoPlay();
             autoPlayInterval = setInterval(nextSlide, DELAY);
         }
@@ -82,6 +90,34 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
         updateDots();
-        startAutoPlay();
+
+        // ---------- Gestion de l'autoplay selon le contexte ----------
+        if (isInAccordion) {
+            // Démarre uniquement si le panneau est déjà ouvert au chargement
+            if (accordionItem.classList.contains('open')) {
+                startAutoPlay();
+            }
+
+            // Observer l'ouverture / fermeture du panneau
+            const observer = new MutationObserver(function (mutations) {
+                mutations.forEach(function (mutation) {
+                    if (mutation.attributeName === 'class') {
+                        if (accordionItem.classList.contains('open')) {
+                            startAutoPlay();
+                        } else {
+                            stopAutoPlay();
+                        }
+                    }
+                });
+            });
+
+            observer.observe(accordionItem, {
+                attributes: true,
+                attributeFilter: ['class']
+            });
+        } else {
+            // Comportement normal pour les pages services/*.html
+            startAutoPlay();
+        }
     });
 });

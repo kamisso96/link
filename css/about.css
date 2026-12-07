@@ -137,48 +137,216 @@ body {
     width: 100%;
 }
 
-/* Liste des services */
-.services-list {
+/* ============================================
+   ACCORDÉON SERVICES
+   ============================================ */
+
+.services-accordion {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.service-item {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 14px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    overflow: hidden;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.service-item.open {
+    background: rgba(0, 0, 0, 0.7);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.service-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    padding: 14px 18px;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.service-toggle:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.7);
+    outline-offset: -2px;
+    border-radius: 14px;
+}
+
+.service-chevron {
+    font-size: 0.7rem;
+    opacity: 0.85;
+    transition: transform 0.35s ease;
+    flex-shrink: 0;
+}
+
+.service-item.open .service-chevron {
+    transform: rotate(180deg);
+}
+
+/* Déroulement du panneau */
+.service-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s ease;
+}
+
+.service-item.open .service-panel {
+    grid-template-rows: 1fr;
+}
+
+.service-panel-inner {
+    overflow: hidden;
+    min-height: 0;
+    padding: 0 18px;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.05s, padding 0.35s ease;
+}
+
+.service-item.open .service-panel-inner {
+    opacity: 1;
+    padding: 0 18px 16px;
+}
+
+/* Description dans le panneau */
+.service-panel-inner .service-description {
+    font-size: 0.82rem;
+    font-weight: 300;
+    line-height: 1.65;
+    color: #ffffff;
+    text-align: left;
+    margin: 0 0 10px;
+}
+
+.service-panel-inner .service-description strong {
+    font-weight: 600;
+}
+
+/* Liste des points forts */
+.service-features {
     list-style: none;
     padding: 0;
-    margin: 0;
-    text-align: center;
+    margin: 0 0 14px 0;
+    text-align: left;
     width: 100%;
 }
 
-.services-list li {
-    padding: 0;
-    margin-bottom: 5px;
+.service-features li {
+    position: relative;
+    padding: 6px 0 6px 18px;
+    font-size: 0.8rem;
+    font-weight: 300;
+    line-height: 1.55;
+    color: #ffffff;
 }
 
-.service-link {
+.service-features li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1;
+    color: #ffffff;
+}
+
+/* Carrousel dans le panneau */
+.carousel {
+    position: relative;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    gap: 0;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    position: relative;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 8px 0 12px;
+}
+
+.carousel-indicators span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Lien "Voir le service" */
+.service-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
     color: #ffffff;
     text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 300;
-    line-height: 1.8;
-    transition: color 0.3s ease;
-    display: inline-block;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 2px;
+    transition: opacity 0.3s ease;
 }
 
-.service-link:hover {
-    color: #ffffff;
-    text-decoration: underline;
-    text-underline-offset: 4px;
+.service-more:hover {
+    opacity: 0.75;
 }
 
-.service-link:active {
-    opacity: 0.7;
+.service-more i {
+    font-size: 0.62rem;
 }
 
-.service-link::after {
-    content: " ›";
-    color: #ffffff;
-    opacity: 0.7;
-    font-size: 1rem;
-}
+/* ============================================
+   FOOTER
+   ============================================ */
 
-/* Footer */
 .footer-section {
     margin-top: 20px;
     margin-bottom: 20px;
@@ -201,7 +369,7 @@ body {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
-    transition: all 0.3s ease;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
     background: rgba(0, 0, 0, 0.5);
     padding: 8px 16px;
     border-radius: 50px;
@@ -240,7 +408,7 @@ body {
     color: #ffffff;
     text-decoration: none;
     font-size: 1rem;
-    transition: all 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .icon-link:hover {

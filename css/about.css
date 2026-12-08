@@ -118,6 +118,10 @@ html {
     font-weight: 300;
     word-break: normal;
     overflow-wrap: break-word;
+
+    display: flex;           /* ← AJOUT */
+    flex-direction: column;  /* ← AJOUT */
+    flex: 1 0 auto;          /* ← AJOUT : occupe la hauteur disponible */
 }
 
 .about-text p {
@@ -419,4 +423,115 @@ html {
 .icon-link:hover {
     background: rgba(0, 0, 0, 0.7);
     transform: scale(1.1);
+}
+
+/* ============================================
+   CASES À COCHER + BOUTON WHATSAPP
+   ============================================ */
+
+.feature-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.feature-text {
+    flex: 1;
+    font-size: 0.8rem;
+    font-weight: 300;
+    line-height: 1.55;
+    color: #ffffff;
+    text-align: left;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+.feature-text strong {
+    font-weight: 600;
+}
+
+/* Case personnalisée */
+.feature-check {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: 4px;
+    background: transparent;
+    position: relative;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-check:checked {
+    background: #25D366;
+    border-color: #25D366;
+}
+
+.feature-check:checked::after {
+    content: "✓";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.feature-check:focus-visible {
+    outline: 2px solid rgba(37, 211, 102, 0.5);
+    outline-offset: 2px;
+}
+
+/* Bouton WhatsApp — caché par défaut */
+.whatsapp-btn {
+    display: none;               /* ← masqué tant qu'aucune sélection */
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 320px;
+    margin: 20px auto 10px;
+    padding: 14px 20px;
+    background: #25D366;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+/* Affiché + collé en bas dès qu'il y a une sélection */
+.whatsapp-btn.visible {
+    display: flex;
+    position: sticky;
+    bottom: 10px;
+    z-index: 5;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe57;
+    transform: translateY(-2px);
+}
+
+.whatsapp-btn:active {
+    transform: translateY(0);
+}
+
+.whatsapp-btn i {
+    font-size: 1.05rem;
 }

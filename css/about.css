@@ -147,6 +147,8 @@ html {
 
 .services-accordion {
     width: 100%;
+    max-width: 320px;
+    margin: auto;           /* ← centrage H + V dans l'espace restant */
     display: flex;
     flex-direction: column;
     gap: 10px;

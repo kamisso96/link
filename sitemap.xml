@@ -62,7 +62,7 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/services"/>
    </url>
 
-   <!-- Catalog -->
+   <!-- Catalog (page principale) -->
    <url>
       <loc>https://aegisnova.vercel.app/catalog</loc>
       <lastmod>2026-12-09</lastmod>
@@ -82,104 +82,36 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalog"/>
    </url>
 
-   <!-- Catalogs / Parfums -->
+   <!-- Catalogues produits (FR uniquement) -->
    <url>
       <loc>https://aegisnova.vercel.app/catalogs/parfums</loc>
       <lastmod>2026-12-09</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/parfums"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/parfums"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/parfums"/>
    </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/en/catalogs/parfums</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/parfums"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/parfums"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/parfums"/>
-   </url>
-
-   <!-- Catalogs / Bijoux -->
    <url>
       <loc>https://aegisnova.vercel.app/catalogs/bijoux</loc>
       <lastmod>2026-12-09</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/bijoux"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/bijoux"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/bijoux"/>
    </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/en/catalogs/bijoux</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/bijoux"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/bijoux"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/bijoux"/>
-   </url>
-
-   <!-- Catalogs / Sofas -->
    <url>
       <loc>https://aegisnova.vercel.app/catalogs/sofas</loc>
       <lastmod>2026-12-09</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/sofas"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/sofas"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/sofas"/>
    </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/en/catalogs/sofas</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/sofas"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/sofas"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/sofas"/>
-   </url>
-
-   <!-- Catalogs / Sacs -->
    <url>
       <loc>https://aegisnova.vercel.app/catalogs/sacs</loc>
       <lastmod>2026-12-09</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/sacs"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/sacs"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/sacs"/>
    </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/en/catalogs/sacs</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/sacs"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/sacs"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/sacs"/>
-   </url>
-
-   <!-- Catalogs / Maquillage -->
    <url>
       <loc>https://aegisnova.vercel.app/catalogs/maquillage</loc>
       <lastmod>2026-12-09</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/maquillage"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/maquillage"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/maquillage"/>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/en/catalogs/maquillage</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalogs/maquillage"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalogs/maquillage"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalogs/maquillage"/>
    </url>
 
 </urlset>

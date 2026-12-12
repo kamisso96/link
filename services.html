@@ -106,12 +106,14 @@
                                                     controls
                                                     playsinline
                                                     preload="none">
+                                                    <track kind="subtitles" src="videos/services/voyage-demo-fr.vtt" srclang="fr" label="Français" default>
+                                                    <track kind="descriptions" src="videos/services/voyage-demo-descriptions-fr.vtt" srclang="fr" label="Descriptions françaises">
                                                 </video>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="carousel-indicators">
-                                        <span></span><span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span>
                                     </div>
                                 </div>
                             </section>
@@ -153,20 +155,28 @@
                                             <div class="carousel-slide"><img src="images/services/sourcing-1.webp" alt="Recherche de fournisseurs"></div>
                                             <div class="carousel-slide"><img src="images/services/sourcing-2.webp" alt="Visite d'usine"></div>
                                             <div class="carousel-slide"><img src="images/services/sourcing-3.webp" alt="Contrôle qualité"></div>
+                                            <div class="carousel-slide"><img src="images/services/sourcing-4.webp" alt="Contrôle qualité"></div>
                                             <div class="carousel-slide">
                                                 <video
                                                     class="carousel-video"
                                                     src="videos/services/sourcing-demo.mp4"
                                                     poster="videos/services/sourcing-demo-poster.webp"
+                                                    aria-label="Démonstration du service de sourcing"
                                                     controls
                                                     playsinline
                                                     preload="none">
+                                                    <track
+                                                        kind="captions"
+                                                        src="videos/services/sourcing-demo-fr.vtt"
+                                                        srclang="fr"
+                                                        label="Français"
+                                                        default>
                                                 </video>
                                             </div>
                                         </div>
                                     </div>
                                     <div class="carousel-indicators">
-                                        <span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span><span></span>
                                     </div>
                                 </div>
                             </section>
@@ -211,6 +221,8 @@
                                                     controls
                                                     playsinline
                                                     preload="none">
+                                                    <track kind="subtitles" src="videos/services/inspection-demo-fr.vtt" srclang="fr" label="Français" default>
+                                                    <track kind="descriptions" src="videos/services/inspection-demo-descriptions-fr.vtt" srclang="fr" label="Descriptions audio en français">
                                                 </video>
                                             </div>
                                         </div>
@@ -274,8 +286,14 @@
                                                     poster="videos/services/consolidation-demo-poster.webp"
                                                     controls
                                                     playsinline
-                                                    preload="none">
+                                                    preload="none"
+                                                    aria-describedby="consolidation-video-description">
+                                                    <track kind="captions" src="videos/services/consolidation-demo-fr.vtt" srclang="fr" label="Français" default>
+                                                    <track kind="descriptions" src="videos/services/consolidation-demo-description.vtt" srclang="fr" label="Description audio">
                                                 </video>
+                                                <p id="consolidation-video-description" class="sr-only">
+                                                    Vidéo de démonstration du service de regroupement des marchandises.
+                                                </p>
                                             </div>
                                         </div>
                                     </div>

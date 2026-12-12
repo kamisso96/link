@@ -5,7 +5,7 @@
    <!-- Home -->
    <url>
       <loc>https://aegisnova.vercel.app/</loc>
-      <lastmod>2026-12-09</lastmod>
+      <lastmod>2026-12-12</lastmod>
       <changefreq>monthly</changefreq>
       <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/"/>
@@ -14,7 +14,7 @@
    </url>
    <url>
       <loc>https://aegisnova.vercel.app/en</loc>
-      <lastmod>2026-12-09</lastmod>
+      <lastmod>2026-12-12</lastmod>
       <changefreq>monthly</changefreq>
       <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/"/>
@@ -25,7 +25,7 @@
    <!-- About -->
    <url>
       <loc>https://aegisnova.vercel.app/about</loc>
-      <lastmod>2026-12-09</lastmod>
+      <lastmod>2026-12-12</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/about"/>
@@ -34,7 +34,7 @@
    </url>
    <url>
       <loc>https://aegisnova.vercel.app/en/about</loc>
-      <lastmod>2026-12-09</lastmod>
+      <lastmod>2026-12-12</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/about"/>
@@ -45,7 +45,7 @@
    <!-- Services -->
    <url>
       <loc>https://aegisnova.vercel.app/services</loc>
-      <lastmod>2026-12-09</lastmod>
+      <lastmod>2026-12-12</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/services"/>
@@ -54,64 +54,12 @@
    </url>
    <url>
       <loc>https://aegisnova.vercel.app/en/services</loc>
-      <lastmod>2026-12-09</lastmod>
+      <lastmod>2026-12-12</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/services"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/services"/>
       <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/services"/>
-   </url>
-
-   <!-- Catalog (page principale) -->
-   <url>
-      <loc>https://aegisnova.vercel.app/catalog</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.8</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalog"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalog"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalog"/>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/en/catalog</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.8</priority>
-      <xhtml:link rel="alternate" hreflang="fr" href="https://aegisnova.vercel.app/catalog"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://aegisnova.vercel.app/en/catalog"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://aegisnova.vercel.app/catalog"/>
-   </url>
-
-   <!-- Catalogues produits (FR uniquement) -->
-   <url>
-      <loc>https://aegisnova.vercel.app/catalogs/parfums</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/catalogs/bijoux</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/catalogs/sofas</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/catalogs/sacs</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-   </url>
-   <url>
-      <loc>https://aegisnova.vercel.app/catalogs/maquillage</loc>
-      <lastmod>2026-12-09</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
    </url>
 
 </urlset>

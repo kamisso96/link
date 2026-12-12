@@ -69,22 +69,23 @@
                                         <strong>Accompagnements d'affaires : </strong>
                                         <li class="feature-item">
                                             <label class="feature-label">
-                                                <span class="feature-text"><strong>Basique - $80/jour :</strong> <span class="price"></span>accompagnement sur les marchés uniquement</span>
+                                                <span class="feature-text"><strong>Basique - $80/jour :</strong> accompagnement sur les marchés uniquement</span>
                                                 <input type="checkbox" class="feature-check" data-service="Voyage d'Affaires & Tourisme" value="Accompagnement d'affaires - Basique $80/jour">
                                             </label>
                                         </li>
                                         <li class="feature-item">
                                             <label class="feature-label">
-                                                <span class="feature-text"><strong>Moyen - $100/jour :</strong> <span class="price"></span>traduction simple + accompagnement sur une journée complète, planification de l'itinéraire, assistance aux négociations</span>
+                                                <span class="feature-text"><strong>Moyen - $100/jour :</strong> traduction simple + accompagnement sur une journée complète, planification de l'itinéraire, assistance aux négociations</span>
                                                 <input type="checkbox" class="feature-check" data-service="Voyage d'Affaires & Tourisme" value="Accompagnement d'affaires - Moyen $100/jour">
                                             </label>
                                         </li>
                                         <li class="feature-item">
                                             <label class="feature-label">
-                                                <span class="feature-text"><strong>Premium - $150/jour :</strong> <span class="price"></span>accompagnateur expérimenté, traduction complète, négociations commerciales complexes, déplacements inter-villes longue distance</span>
+                                                <span class="feature-text"><strong>Premium - $150/jour :</strong> accompagnateur expérimenté, traduction complète, négociations commerciales complexes, déplacements inter-villes longue distance</span>
                                                 <input type="checkbox" class="feature-check" data-service="Voyage d'Affaires & Tourisme" value="Accompagnement d'affaires - Premium $150/jour">
                                             </label>
                                         </li>
+                                    </ul>
 
                                     <strong>Non inclus :</strong>
                                     <p>
@@ -97,10 +98,20 @@
                                             <div class="carousel-slide"><img src="images/services/travel-2.webp" alt="Visite d'usine"></div>
                                             <div class="carousel-slide"><img src="images/services/tourism-1.webp" alt="Circuit touristique"></div>
                                             <div class="carousel-slide"><img src="images/services/tourism-2.webp" alt="Site culturel"></div>
+                                            <div class="carousel-slide">
+                                                <video
+                                                    class="carousel-video"
+                                                    src="videos/services/voyage-demo.mp4"
+                                                    poster="videos/services/voyage-demo-poster.webp"
+                                                    controls
+                                                    playsinline
+                                                    preload="none">
+                                                </video>
+                                            </div>
                                         </div>
                                     </div>
                                     <div class="carousel-indicators">
-                                        <span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span><span></span>
                                     </div>
                                 </div>
                             </section>
@@ -142,10 +153,20 @@
                                             <div class="carousel-slide"><img src="images/services/sourcing-1.webp" alt="Recherche de fournisseurs"></div>
                                             <div class="carousel-slide"><img src="images/services/sourcing-2.webp" alt="Visite d'usine"></div>
                                             <div class="carousel-slide"><img src="images/services/sourcing-3.webp" alt="Contrôle qualité"></div>
+                                            <div class="carousel-slide">
+                                                <video
+                                                    class="carousel-video"
+                                                    src="videos/services/sourcing-demo.mp4"
+                                                    poster="videos/services/sourcing-demo-poster.webp"
+                                                    controls
+                                                    playsinline
+                                                    preload="none">
+                                                </video>
+                                            </div>
                                         </div>
                                     </div>
                                     <div class="carousel-indicators">
-                                        <span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span>
                                     </div>
                                 </div>
                             </section>
@@ -182,10 +203,20 @@
                                             <div class="carousel-slide"><img src="images/services/inspection-1.webp" alt="Contrôle qualité"></div>
                                             <div class="carousel-slide"><img src="images/services/inspection-2.webp" alt="Audit d'usine"></div>
                                             <div class="carousel-slide"><img src="images/services/inspection-3.webp" alt="Rapport d'inspection"></div>
+                                            <div class="carousel-slide">
+                                                <video
+                                                    class="carousel-video"
+                                                    src="videos/services/inspection-demo.mp4"
+                                                    poster="videos/services/inspection-demo-poster.webp"
+                                                    controls
+                                                    playsinline
+                                                    preload="none">
+                                                </video>
+                                            </div>
                                         </div>
                                     </div>
                                     <div class="carousel-indicators">
-                                        <span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span>
                                     </div>
                                 </div>
                             </section>
@@ -233,6 +264,24 @@
                                         <li><strong>Stockage gratuit :</strong> <span class="price">3 à 7 jours</span></li>
                                         <li><strong>Au-delà :</strong> frais de stockage journalier de $2</li>
                                     </ul>
+
+                                    <div class="carousel">
+                                        <div class="carousel-track">
+                                            <div class="carousel-slide">
+                                                <video
+                                                    class="carousel-video"
+                                                    src="videos/services/consolidation-demo.mp4"
+                                                    poster="videos/services/consolidation-demo-poster.webp"
+                                                    controls
+                                                    playsinline
+                                                    preload="none">
+                                                </video>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-indicators">
+                                        <span></span>
+                                    </div>
                                 </div>
                             </section>
                         </div>
@@ -292,7 +341,6 @@
                 var total = selected.length;
                 if (total === 0) return;
 
-                // Regroupement par service
                 var grouped = {};
                 selected.forEach(function (cb) {
                     var service = cb.dataset.service;
@@ -300,7 +348,6 @@
                     grouped[service].push(cb.value);
                 });
 
-                // Phrase d'introduction : singulier / pluriel
                 var intro = (total === 1)
                     ? "Je suis intéressé par ce service et souhaiterais recevoir d'avantage d'informations."
                     : "Je suis intéressé par ces services et souhaiterais recevoir d'avantage d'informations.";

@@ -91,6 +91,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
         updateDots();
 
+        // --- Vidéos : pause de l'autoplay pendant la lecture ---
+        const videos = track.querySelectorAll('video');
+        videos.forEach(function (video) {
+            video.addEventListener('play', stopAutoPlay);
+            video.addEventListener('pause', startAutoPlay);
+            video.addEventListener('ended', startAutoPlay);
+        });
+
         // ---------- Gestion de l'autoplay selon le contexte ----------
         if (isInAccordion) {
             // Démarre uniquement si le panneau est déjà ouvert au chargement
